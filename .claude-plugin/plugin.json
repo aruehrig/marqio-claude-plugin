@@ -1,0 +1,19 @@
+{
+  "name": "marqio",
+  "displayName": "Marqio Trademark Check",
+  "version": "1.0.0",
+  "description": "Check proposed names against EU and German trademark registers, find Nice classes and, after your confirmation, run a clearance search with a cited case file.",
+  "author": {
+    "name": "Shio Ventures GmbH (Marqio)",
+    "email": "hello@marqio.ai",
+    "url": "https://marqio.ai"
+  },
+  "homepage": "https://marqio.ai/en/in-claude-and-chatgpt",
+  "license": "MIT",
+  "keywords": ["trademark", "brand name", "naming", "clearance", "nice classification", "euipo", "dpma"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://marqio.ai/en/in-claude-and-chatgpt",
+  "supportUrl": "https://marqio.ai/en/faq",
+  "privacyPolicyUrl": "https://marqio.ai/en/privacy",
+  "termsOfServiceUrl": "https://marqio.ai/en/terms"
+}
