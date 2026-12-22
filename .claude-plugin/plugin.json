@@ -11,7 +11,7 @@
   "homepage": "https://marqio.ai/en/in-claude-and-chatgpt",
   "license": "MIT",
   "keywords": ["trademark", "brand name", "naming", "clearance", "nice classification", "euipo", "dpma"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://marqio.ai/en/in-claude-and-chatgpt",
   "supportUrl": "https://marqio.ai/en/faq",
   "privacyPolicyUrl": "https://marqio.ai/en/privacy",
